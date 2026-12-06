@@ -1,0 +1,919 @@
+model,removed,receiver,base_share_pp,gain_pp,diversion_pct
+nearest,DDX,DorFit,13.068534356450186,0.0,0.0
+nearest,DDX,Fitnation,13.068534356450186,0.0,0.0
+nearest,DDX,Kometa,13.068534356450186,0.0,0.0
+nearest,DDX,La Salute,13.068534356450186,0.0,0.0
+nearest,DDX,Magneto,13.068534356450186,0.0,0.0
+nearest,DDX,MetroFitness,13.068534356450186,0.0,0.0
+nearest,DDX,Spirit,13.068534356450186,3.496460962028422,26.75480560146125
+nearest,DDX,Time2Fit,13.068534356450186,0.0,0.0
+nearest,DDX,World Class,13.068534356450186,0.0,0.0
+nearest,DDX,XFIT,13.068534356450186,0.0,0.0
+nearest,DDX,Z Fitness,13.068534356450186,0.9468634529810398,7.245368356962692
+nearest,DDX,Zebra,13.068534356450186,0.0,0.0
+nearest,DDX,Академия Спорта,13.068534356450186,6.629180861687182,50.726276419935665
+nearest,DDX,Арена,13.068534356450186,0.0,0.0
+nearest,DDX,Легион,13.068534356450186,0.0,0.0
+nearest,DDX,СССР,13.068534356450186,1.996029079753547,15.273549621640429
+nearest,DDX,Территория фитнеса,13.068534356450186,0.0,0.0
+nearest,DorFit,DDX,0.0,0.0,
+nearest,DorFit,Fitnation,0.0,0.0,
+nearest,DorFit,Kometa,0.0,0.0,
+nearest,DorFit,La Salute,0.0,0.0,
+nearest,DorFit,Magneto,0.0,0.0,
+nearest,DorFit,MetroFitness,0.0,0.0,
+nearest,DorFit,Spirit,0.0,0.0,
+nearest,DorFit,Time2Fit,0.0,0.0,
+nearest,DorFit,World Class,0.0,0.0,
+nearest,DorFit,XFIT,0.0,0.0,
+nearest,DorFit,Z Fitness,0.0,0.0,
+nearest,DorFit,Zebra,0.0,0.0,
+nearest,DorFit,Академия Спорта,0.0,0.0,
+nearest,DorFit,Арена,0.0,0.0,
+nearest,DorFit,Легион,0.0,0.0,
+nearest,DorFit,СССР,0.0,0.0,
+nearest,DorFit,Территория фитнеса,0.0,0.0,
+nearest,Fitnation,DDX,0.0,0.0,
+nearest,Fitnation,DorFit,0.0,0.0,
+nearest,Fitnation,Kometa,0.0,0.0,
+nearest,Fitnation,La Salute,0.0,0.0,
+nearest,Fitnation,Magneto,0.0,0.0,
+nearest,Fitnation,MetroFitness,0.0,0.0,
+nearest,Fitnation,Spirit,0.0,0.0,
+nearest,Fitnation,Time2Fit,0.0,0.0,
+nearest,Fitnation,World Class,0.0,0.0,
+nearest,Fitnation,XFIT,0.0,0.0,
+nearest,Fitnation,Z Fitness,0.0,0.0,
+nearest,Fitnation,Zebra,0.0,0.0,
+nearest,Fitnation,Академия Спорта,0.0,0.0,
+nearest,Fitnation,Арена,0.0,0.0,
+nearest,Fitnation,Легион,0.0,0.0,
+nearest,Fitnation,СССР,0.0,0.0,
+nearest,Fitnation,Территория фитнеса,0.0,0.0,
+nearest,Kometa,DDX,6.208605258322251,0.0,0.0
+nearest,Kometa,DorFit,6.208605258322251,0.0,0.0
+nearest,Kometa,Fitnation,6.208605258322251,0.0,0.0
+nearest,Kometa,La Salute,6.208605258322251,0.0,0.0
+nearest,Kometa,Magneto,6.208605258322251,5.853957722511822,94.28780666422551
+nearest,Kometa,MetroFitness,6.208605258322251,0.0,0.0
+nearest,Kometa,Spirit,6.208605258322251,0.3546475358104253,5.712193335774444
+nearest,Kometa,Time2Fit,6.208605258322251,0.0,0.0
+nearest,Kometa,World Class,6.208605258322251,0.0,0.0
+nearest,Kometa,XFIT,6.208605258322251,0.0,0.0
+nearest,Kometa,Z Fitness,6.208605258322251,0.0,0.0
+nearest,Kometa,Zebra,6.208605258322251,0.0,0.0
+nearest,Kometa,Академия Спорта,6.208605258322251,0.0,0.0
+nearest,Kometa,Арена,6.208605258322251,0.0,0.0
+nearest,Kometa,Легион,6.208605258322251,0.0,0.0
+nearest,Kometa,СССР,6.208605258322251,0.0,0.0
+nearest,Kometa,Территория фитнеса,6.208605258322251,0.0,0.0
+nearest,La Salute,DDX,0.29553961317535427,0.0,0.0
+nearest,La Salute,DorFit,0.29553961317535427,0.0,0.0
+nearest,La Salute,Fitnation,0.29553961317535427,0.0,0.0
+nearest,La Salute,Kometa,0.29553961317535427,0.0,0.0
+nearest,La Salute,Magneto,0.29553961317535427,0.0,0.0
+nearest,La Salute,MetroFitness,0.29553961317535427,0.0,0.0
+nearest,La Salute,Spirit,0.29553961317535427,0.0,0.0
+nearest,La Salute,Time2Fit,0.29553961317535427,0.0,0.0
+nearest,La Salute,World Class,0.29553961317535427,0.0,0.0
+nearest,La Salute,XFIT,0.29553961317535427,0.0,0.0
+nearest,La Salute,Z Fitness,0.29553961317535427,0.0,0.0
+nearest,La Salute,Zebra,0.29553961317535427,0.0,0.0
+nearest,La Salute,Академия Спорта,0.29553961317535427,0.0,0.0
+nearest,La Salute,Арена,0.29553961317535427,0.0,0.0
+nearest,La Salute,Легион,0.29553961317535427,0.0,0.0
+nearest,La Salute,СССР,0.29553961317535427,0.0,0.0
+nearest,La Salute,Территория фитнеса,0.29553961317535427,0.29553961317535027,99.99999999999865
+nearest,Magneto,DDX,10.628059166113704,0.0,0.0
+nearest,Magneto,DorFit,10.628059166113704,0.0,0.0
+nearest,Magneto,Fitnation,10.628059166113704,0.0,0.0
+nearest,Magneto,Kometa,10.628059166113704,6.0494685435355215,56.91978609625667
+nearest,Magneto,La Salute,10.628059166113704,0.0,0.0
+nearest,Magneto,MetroFitness,10.628059166113704,0.0,0.0
+nearest,Magneto,Spirit,10.628059166113704,1.5504462783507016,14.588235294117615
+nearest,Magneto,Time2Fit,10.628059166113704,0.0,0.0
+nearest,Magneto,World Class,10.628059166113704,0.0,0.0
+nearest,Magneto,XFIT,10.628059166113704,0.0,0.0
+nearest,Magneto,Z Fitness,10.628059166113704,1.5970506019668171,15.026737967914423
+nearest,Magneto,Zebra,10.628059166113704,0.0,0.0
+nearest,Magneto,Академия Спорта,10.628059166113704,0.0,0.0
+nearest,Magneto,Арена,10.628059166113704,0.0,0.0
+nearest,Magneto,Легион,10.628059166113704,0.0,0.0
+nearest,Magneto,СССР,10.628059166113704,0.0,0.0
+nearest,Magneto,Территория фитнеса,10.628059166113704,1.4310937422606536,13.465240641711187
+nearest,MetroFitness,DDX,0.0,0.0,
+nearest,MetroFitness,DorFit,0.0,0.0,
+nearest,MetroFitness,Fitnation,0.0,0.0,
+nearest,MetroFitness,Kometa,0.0,0.0,
+nearest,MetroFitness,La Salute,0.0,0.0,
+nearest,MetroFitness,Magneto,0.0,0.0,
+nearest,MetroFitness,Spirit,0.0,0.0,
+nearest,MetroFitness,Time2Fit,0.0,0.0,
+nearest,MetroFitness,World Class,0.0,0.0,
+nearest,MetroFitness,XFIT,0.0,0.0,
+nearest,MetroFitness,Z Fitness,0.0,0.0,
+nearest,MetroFitness,Zebra,0.0,0.0,
+nearest,MetroFitness,Академия Спорта,0.0,0.0,
+nearest,MetroFitness,Арена,0.0,0.0,
+nearest,MetroFitness,Легион,0.0,0.0,
+nearest,MetroFitness,СССР,0.0,0.0,
+nearest,MetroFitness,Территория фитнеса,0.0,0.0,
+nearest,Spirit,DDX,14.816764837464397,2.985885565464418,20.152075019200982
+nearest,Spirit,DorFit,14.816764837464397,0.0,0.0
+nearest,Spirit,Fitnation,14.816764837464397,0.0,0.0
+nearest,Spirit,Kometa,14.816764837464397,0.048877705255923054,0.329881089374754
+nearest,Spirit,La Salute,14.816764837464397,0.0,0.0
+nearest,Spirit,Magneto,14.816764837464397,5.652925446288645,38.15222491751467
+nearest,Spirit,MetroFitness,14.816764837464397,0.08849988505256237,0.5972956041577252
+nearest,Spirit,Time2Fit,14.816764837464397,0.0,0.0
+nearest,Spirit,World Class,14.816764837464397,0.0,0.0
+nearest,Spirit,XFIT,14.816764837464397,0.0,0.0
+nearest,Spirit,Z Fitness,14.816764837464397,0.0,0.0
+nearest,Spirit,Zebra,14.816764837464397,0.0,0.0
+nearest,Spirit,Академия Спорта,14.816764837464397,0.0,0.0
+nearest,Spirit,Арена,14.816764837464397,0.0,0.0
+nearest,Spirit,Легион,14.816764837464397,0.0,0.0
+nearest,Spirit,СССР,14.816764837464397,6.040576235402841,40.768523369751804
+nearest,Spirit,Территория фитнеса,14.816764837464397,0.0,0.0
+nearest,Time2Fit,DDX,0.0,0.0,
+nearest,Time2Fit,DorFit,0.0,0.0,
+nearest,Time2Fit,Fitnation,0.0,0.0,
+nearest,Time2Fit,Kometa,0.0,0.0,
+nearest,Time2Fit,La Salute,0.0,0.0,
+nearest,Time2Fit,Magneto,0.0,0.0,
+nearest,Time2Fit,MetroFitness,0.0,0.0,
+nearest,Time2Fit,Spirit,0.0,0.0,
+nearest,Time2Fit,World Class,0.0,0.0,
+nearest,Time2Fit,XFIT,0.0,0.0,
+nearest,Time2Fit,Z Fitness,0.0,0.0,
+nearest,Time2Fit,Zebra,0.0,0.0,
+nearest,Time2Fit,Академия Спорта,0.0,0.0,
+nearest,Time2Fit,Арена,0.0,0.0,
+nearest,Time2Fit,Легион,0.0,0.0,
+nearest,Time2Fit,СССР,0.0,0.0,
+nearest,Time2Fit,Территория фитнеса,0.0,0.0,
+nearest,World Class,DDX,0.0,0.0,
+nearest,World Class,DorFit,0.0,0.0,
+nearest,World Class,Fitnation,0.0,0.0,
+nearest,World Class,Kometa,0.0,0.0,
+nearest,World Class,La Salute,0.0,0.0,
+nearest,World Class,Magneto,0.0,0.0,
+nearest,World Class,MetroFitness,0.0,0.0,
+nearest,World Class,Spirit,0.0,0.0,
+nearest,World Class,Time2Fit,0.0,0.0,
+nearest,World Class,XFIT,0.0,0.0,
+nearest,World Class,Z Fitness,0.0,0.0,
+nearest,World Class,Zebra,0.0,0.0,
+nearest,World Class,Академия Спорта,0.0,0.0,
+nearest,World Class,Арена,0.0,0.0,
+nearest,World Class,Легион,0.0,0.0,
+nearest,World Class,СССР,0.0,0.0,
+nearest,World Class,Территория фитнеса,0.0,0.0,
+nearest,XFIT,DDX,0.15889246749309538,0.0,0.0
+nearest,XFIT,DorFit,0.15889246749309538,0.0,0.0
+nearest,XFIT,Fitnation,0.15889246749309538,0.0,0.0
+nearest,XFIT,Kometa,0.15889246749309538,0.0,0.0
+nearest,XFIT,La Salute,0.15889246749309538,0.0,0.0
+nearest,XFIT,Magneto,0.15889246749309538,0.0,0.0
+nearest,XFIT,MetroFitness,0.15889246749309538,0.0,0.0
+nearest,XFIT,Spirit,0.15889246749309538,0.0,0.0
+nearest,XFIT,Time2Fit,0.15889246749309538,0.0,0.0
+nearest,XFIT,World Class,0.15889246749309538,0.0,0.0
+nearest,XFIT,Z Fitness,0.15889246749309538,0.0,0.0
+nearest,XFIT,Zebra,0.15889246749309538,0.0,0.0
+nearest,XFIT,Академия Спорта,0.15889246749309538,0.1588924674930965,100.0000000000007
+nearest,XFIT,Арена,0.15889246749309538,0.0,0.0
+nearest,XFIT,Легион,0.15889246749309538,0.0,0.0
+nearest,XFIT,СССР,0.15889246749309538,0.0,0.0
+nearest,XFIT,Территория фитнеса,0.15889246749309538,0.0,0.0
+nearest,Z Fitness,DDX,10.237471695938082,1.79597149545023,17.543115612840396
+nearest,Z Fitness,DorFit,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Fitnation,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Kometa,10.237471695938082,0.0,0.0
+nearest,Z Fitness,La Salute,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Magneto,10.237471695938082,0.0,0.0
+nearest,Z Fitness,MetroFitness,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Spirit,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Time2Fit,10.237471695938082,0.0,0.0
+nearest,Z Fitness,World Class,10.237471695938082,0.0,0.0
+nearest,Z Fitness,XFIT,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Zebra,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Академия Спорта,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Арена,10.237471695938082,0.0,0.0
+nearest,Z Fitness,Легион,10.237471695938082,0.0,0.0
+nearest,Z Fitness,СССР,10.237471695938082,3.760173232246431,36.72951040966837
+nearest,Z Fitness,Территория фитнеса,10.237471695938082,4.681326968241411,45.72737397749113
+nearest,Zebra,DDX,0.0,0.0,
+nearest,Zebra,DorFit,0.0,0.0,
+nearest,Zebra,Fitnation,0.0,0.0,
+nearest,Zebra,Kometa,0.0,0.0,
+nearest,Zebra,La Salute,0.0,0.0,
+nearest,Zebra,Magneto,0.0,0.0,
+nearest,Zebra,MetroFitness,0.0,0.0,
+nearest,Zebra,Spirit,0.0,0.0,
+nearest,Zebra,Time2Fit,0.0,0.0,
+nearest,Zebra,World Class,0.0,0.0,
+nearest,Zebra,XFIT,0.0,0.0,
+nearest,Zebra,Z Fitness,0.0,0.0,
+nearest,Zebra,Академия Спорта,0.0,0.0,
+nearest,Zebra,Арена,0.0,0.0,
+nearest,Zebra,Легион,0.0,0.0,
+nearest,Zebra,СССР,0.0,0.0,
+nearest,Zebra,Территория фитнеса,0.0,0.0,
+nearest,Академия Спорта,DDX,18.00859265975822,18.008592659758218,99.99999999999997
+nearest,Академия Спорта,DorFit,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Fitnation,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Kometa,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,La Salute,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Magneto,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,MetroFitness,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Spirit,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Time2Fit,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,World Class,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,XFIT,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Z Fitness,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Zebra,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Арена,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Легион,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,СССР,18.00859265975822,0.0,0.0
+nearest,Академия Спорта,Территория фитнеса,18.00859265975822,0.0,0.0
+nearest,Арена,DDX,0.0,0.0,
+nearest,Арена,DorFit,0.0,0.0,
+nearest,Арена,Fitnation,0.0,0.0,
+nearest,Арена,Kometa,0.0,0.0,
+nearest,Арена,La Salute,0.0,0.0,
+nearest,Арена,Magneto,0.0,0.0,
+nearest,Арена,MetroFitness,0.0,0.0,
+nearest,Арена,Spirit,0.0,0.0,
+nearest,Арена,Time2Fit,0.0,0.0,
+nearest,Арена,World Class,0.0,0.0,
+nearest,Арена,XFIT,0.0,0.0,
+nearest,Арена,Z Fitness,0.0,0.0,
+nearest,Арена,Zebra,0.0,0.0,
+nearest,Арена,Академия Спорта,0.0,0.0,
+nearest,Арена,Легион,0.0,0.0,
+nearest,Арена,СССР,0.0,0.0,
+nearest,Арена,Территория фитнеса,0.0,0.0,
+nearest,Легион,DDX,0.0,0.0,
+nearest,Легион,DorFit,0.0,0.0,
+nearest,Легион,Fitnation,0.0,0.0,
+nearest,Легион,Kometa,0.0,0.0,
+nearest,Легион,La Salute,0.0,0.0,
+nearest,Легион,Magneto,0.0,0.0,
+nearest,Легион,MetroFitness,0.0,0.0,
+nearest,Легион,Spirit,0.0,0.0,
+nearest,Легион,Time2Fit,0.0,0.0,
+nearest,Легион,World Class,0.0,0.0,
+nearest,Легион,XFIT,0.0,0.0,
+nearest,Легион,Z Fitness,0.0,0.0,
+nearest,Легион,Zebra,0.0,0.0,
+nearest,Легион,Академия Спорта,0.0,0.0,
+nearest,Легион,Арена,0.0,0.0,
+nearest,Легион,СССР,0.0,0.0,
+nearest,Легион,Территория фитнеса,0.0,0.0,
+nearest,СССР,DDX,4.8661734000141985,1.1287339841658728,23.19551506657324
+nearest,СССР,DorFit,4.8661734000141985,0.0,0.0
+nearest,СССР,Fitnation,4.8661734000141985,0.0,0.0
+nearest,СССР,Kometa,4.8661734000141985,0.0,0.0
+nearest,СССР,La Salute,4.8661734000141985,0.0,0.0
+nearest,СССР,Magneto,4.8661734000141985,0.0,0.0
+nearest,СССР,MetroFitness,4.8661734000141985,0.0,0.0
+nearest,СССР,Spirit,4.8661734000141985,2.858777412061599,58.74795608502684
+nearest,СССР,Time2Fit,4.8661734000141985,0.0,0.0
+nearest,СССР,World Class,4.8661734000141985,0.0,0.0
+nearest,СССР,XFIT,4.8661734000141985,0.0,0.0
+nearest,СССР,Z Fitness,4.8661734000141985,0.8786620037867259,18.056528848399896
+nearest,СССР,Zebra,4.8661734000141985,0.0,0.0
+nearest,СССР,Академия Спорта,4.8661734000141985,0.0,0.0
+nearest,СССР,Арена,4.8661734000141985,0.0,0.0
+nearest,СССР,Легион,4.8661734000141985,0.0,0.0
+nearest,СССР,Территория фитнеса,4.8661734000141985,0.0,0.0
+nearest,Территория фитнеса,DDX,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,DorFit,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Fitnation,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Kometa,21.71136654527051,0.218244637421801,1.0052091238326142
+nearest,Территория фитнеса,La Salute,21.71136654527051,8.121091102483831,37.4047901846735
+nearest,Территория фитнеса,Magneto,21.71136654527051,7.7624616091326715,35.75298493048382
+nearest,Территория фитнеса,MetroFitness,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Spirit,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Time2Fit,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,World Class,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,XFIT,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Z Fitness,21.71136654527051,5.609569196232204,25.837015761010043
+nearest,Территория фитнеса,Zebra,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Академия Спорта,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Арена,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,Легион,21.71136654527051,0.0,0.0
+nearest,Территория фитнеса,СССР,21.71136654527051,0.0,0.0
+generalized,DDX,DorFit,14.776980658767716,0.0,0.0
+generalized,DDX,Fitnation,14.776980658767716,0.0,0.0
+generalized,DDX,Kometa,14.776980658767716,0.0,0.0
+generalized,DDX,La Salute,14.776980658767716,0.0,0.0
+generalized,DDX,Magneto,14.776980658767716,0.0,0.0
+generalized,DDX,MetroFitness,14.776980658767716,0.0,0.0
+generalized,DDX,Spirit,14.776980658767716,3.782907048644539,25.600000000000026
+generalized,DDX,Time2Fit,14.776980658767716,0.0,0.0
+generalized,DDX,World Class,14.776980658767716,0.0,0.0
+generalized,DDX,XFIT,14.776980658767716,0.0,0.0
+generalized,DDX,Z Fitness,14.776980658767716,0.9468634529810362,6.4076923076922885
+generalized,DDX,Zebra,14.776980658767716,0.0,0.0
+generalized,DDX,Академия Спорта,14.776980658767716,7.128188131625574,48.2384615384616
+generalized,DDX,Арена,14.776980658767716,0.0,0.0
+generalized,DDX,Легион,14.776980658767716,0.0,0.0
+generalized,DDX,СССР,14.776980658767716,2.9190220255165773,19.753846153846162
+generalized,DDX,Территория фитнеса,14.776980658767716,0.0,0.0
+generalized,DorFit,DDX,0.0,0.0,
+generalized,DorFit,Fitnation,0.0,0.0,
+generalized,DorFit,Kometa,0.0,0.0,
+generalized,DorFit,La Salute,0.0,0.0,
+generalized,DorFit,Magneto,0.0,0.0,
+generalized,DorFit,MetroFitness,0.0,0.0,
+generalized,DorFit,Spirit,0.0,0.0,
+generalized,DorFit,Time2Fit,0.0,0.0,
+generalized,DorFit,World Class,0.0,0.0,
+generalized,DorFit,XFIT,0.0,0.0,
+generalized,DorFit,Z Fitness,0.0,0.0,
+generalized,DorFit,Zebra,0.0,0.0,
+generalized,DorFit,Академия Спорта,0.0,0.0,
+generalized,DorFit,Арена,0.0,0.0,
+generalized,DorFit,Легион,0.0,0.0,
+generalized,DorFit,СССР,0.0,0.0,
+generalized,DorFit,Территория фитнеса,0.0,0.0,
+generalized,Fitnation,DDX,0.0,0.0,
+generalized,Fitnation,DorFit,0.0,0.0,
+generalized,Fitnation,Kometa,0.0,0.0,
+generalized,Fitnation,La Salute,0.0,0.0,
+generalized,Fitnation,Magneto,0.0,0.0,
+generalized,Fitnation,MetroFitness,0.0,0.0,
+generalized,Fitnation,Spirit,0.0,0.0,
+generalized,Fitnation,Time2Fit,0.0,0.0,
+generalized,Fitnation,World Class,0.0,0.0,
+generalized,Fitnation,XFIT,0.0,0.0,
+generalized,Fitnation,Z Fitness,0.0,0.0,
+generalized,Fitnation,Zebra,0.0,0.0,
+generalized,Fitnation,Академия Спорта,0.0,0.0,
+generalized,Fitnation,Арена,0.0,0.0,
+generalized,Fitnation,Легион,0.0,0.0,
+generalized,Fitnation,СССР,0.0,0.0,
+generalized,Fitnation,Территория фитнеса,0.0,0.0,
+generalized,Kometa,DDX,2.3881874126208436,0.0,0.0
+generalized,Kometa,DorFit,2.3881874126208436,0.0,0.0
+generalized,Kometa,Fitnation,2.3881874126208436,0.0,0.0
+generalized,Kometa,La Salute,2.3881874126208436,0.0,0.0
+generalized,Kometa,Magneto,2.3881874126208436,1.5140721721137385,63.39838172298907
+generalized,Kometa,MetroFitness,2.3881874126208436,0.0,0.0
+generalized,Kometa,Spirit,2.3881874126208436,0.2705324151374384,11.327939076630123
+generalized,Kometa,Time2Fit,2.3881874126208436,0.0,0.0
+generalized,Kometa,World Class,2.3881874126208436,0.0,0.0
+generalized,Kometa,XFIT,2.3881874126208436,0.0,0.0
+generalized,Kometa,Z Fitness,2.3881874126208436,0.0,0.0
+generalized,Kometa,Zebra,2.3881874126208436,0.0,0.0
+generalized,Kometa,Академия Спорта,2.3881874126208436,0.0,0.0
+generalized,Kometa,Арена,2.3881874126208436,0.0,0.0
+generalized,Kometa,Легион,2.3881874126208436,0.0,0.0
+generalized,Kometa,СССР,2.3881874126208436,0.0,0.0
+generalized,Kometa,Территория фитнеса,2.3881874126208436,0.6035828253696707,25.273679200380972
+generalized,La Salute,DDX,0.29553961317535427,0.0,0.0
+generalized,La Salute,DorFit,0.29553961317535427,0.0,0.0
+generalized,La Salute,Fitnation,0.29553961317535427,0.0,0.0
+generalized,La Salute,Kometa,0.29553961317535427,0.0,0.0
+generalized,La Salute,Magneto,0.29553961317535427,0.0,0.0
+generalized,La Salute,MetroFitness,0.29553961317535427,0.0,0.0
+generalized,La Salute,Spirit,0.29553961317535427,0.0,0.0
+generalized,La Salute,Time2Fit,0.29553961317535427,0.0,0.0
+generalized,La Salute,World Class,0.29553961317535427,0.0,0.0
+generalized,La Salute,XFIT,0.29553961317535427,0.0,0.0
+generalized,La Salute,Z Fitness,0.29553961317535427,0.0,0.0
+generalized,La Salute,Zebra,0.29553961317535427,0.0,0.0
+generalized,La Salute,Академия Спорта,0.29553961317535427,0.0,0.0
+generalized,La Salute,Арена,0.29553961317535427,0.0,0.0
+generalized,La Salute,Легион,0.29553961317535427,0.0,0.0
+generalized,La Salute,СССР,0.29553961317535427,0.0,0.0
+generalized,La Salute,Территория фитнеса,0.29553961317535427,0.2955396131753574,100.00000000000105
+generalized,Magneto,DDX,1.2276260854976258,0.0,0.0
+generalized,Magneto,DorFit,1.2276260854976258,0.0,0.0
+generalized,Magneto,Fitnation,1.2276260854976258,0.0,0.0
+generalized,Magneto,Kometa,1.2276260854976258,0.38761156958767673,31.574074074074108
+generalized,Magneto,La Salute,1.2276260854976258,0.0,0.0
+generalized,Magneto,MetroFitness,1.2276260854976258,0.0,0.0
+generalized,Magneto,Spirit,1.2276260854976258,0.0,0.0
+generalized,Magneto,Time2Fit,1.2276260854976258,0.0,0.0
+generalized,Magneto,World Class,1.2276260854976258,0.0,0.0
+generalized,Magneto,XFIT,1.2276260854976258,0.0,0.0
+generalized,Magneto,Z Fitness,1.2276260854976258,0.0,0.0
+generalized,Magneto,Zebra,1.2276260854976258,0.0,0.0
+generalized,Magneto,Академия Спорта,1.2276260854976258,0.0,0.0
+generalized,Magneto,Арена,1.2276260854976258,0.0,0.0
+generalized,Magneto,Легион,1.2276260854976258,0.0,0.0
+generalized,Magneto,СССР,1.2276260854976258,0.0,0.0
+generalized,Magneto,Территория фитнеса,1.2276260854976258,0.8400145159099495,68.42592592592592
+generalized,MetroFitness,DDX,0.0,0.0,
+generalized,MetroFitness,DorFit,0.0,0.0,
+generalized,MetroFitness,Fitnation,0.0,0.0,
+generalized,MetroFitness,Kometa,0.0,0.0,
+generalized,MetroFitness,La Salute,0.0,0.0,
+generalized,MetroFitness,Magneto,0.0,0.0,
+generalized,MetroFitness,Spirit,0.0,0.0,
+generalized,MetroFitness,Time2Fit,0.0,0.0,
+generalized,MetroFitness,World Class,0.0,0.0,
+generalized,MetroFitness,XFIT,0.0,0.0,
+generalized,MetroFitness,Z Fitness,0.0,0.0,
+generalized,MetroFitness,Zebra,0.0,0.0,
+generalized,MetroFitness,Академия Спорта,0.0,0.0,
+generalized,MetroFitness,Арена,0.0,0.0,
+generalized,MetroFitness,Легион,0.0,0.0,
+generalized,MetroFitness,СССР,0.0,0.0,
+generalized,MetroFitness,Территория фитнеса,0.0,0.0,
+generalized,Spirit,DDX,18.109758142729785,3.666763366587638,20.24744525955843
+generalized,Spirit,DorFit,18.109758142729785,0.0,0.0
+generalized,Spirit,Fitnation,18.109758142729785,0.0,0.0
+generalized,Spirit,Kometa,18.109758142729785,0.4546763279620838,2.5106703489831803
+generalized,Spirit,La Salute,18.109758142729785,0.0,0.0
+generalized,Spirit,Magneto,18.109758142729785,1.8062017128293766,9.973637961335676
+generalized,Spirit,MetroFitness,18.109758142729785,0.750053942237394,4.141711536542553
+generalized,Spirit,Time2Fit,18.109758142729785,0.0,0.0
+generalized,Spirit,World Class,18.109758142729785,0.0,0.0
+generalized,Spirit,XFIT,18.109758142729785,0.0,0.0
+generalized,Spirit,Z Fitness,18.109758142729785,1.0025613031563907,5.53602811950789
+generalized,Spirit,Zebra,18.109758142729785,0.0,0.0
+generalized,Spirit,Академия Спорта,18.109758142729785,0.0,0.0
+generalized,Spirit,Арена,18.109758142729785,0.0,0.0
+generalized,Spirit,Легион,18.109758142729785,0.0,0.0
+generalized,Spirit,СССР,18.109758142729785,10.4295014899569,57.59050677407226
+generalized,Spirit,Территория фитнеса,18.109758142729785,0.0,0.0
+generalized,Time2Fit,DDX,0.0,0.0,
+generalized,Time2Fit,DorFit,0.0,0.0,
+generalized,Time2Fit,Fitnation,0.0,0.0,
+generalized,Time2Fit,Kometa,0.0,0.0,
+generalized,Time2Fit,La Salute,0.0,0.0,
+generalized,Time2Fit,Magneto,0.0,0.0,
+generalized,Time2Fit,MetroFitness,0.0,0.0,
+generalized,Time2Fit,Spirit,0.0,0.0,
+generalized,Time2Fit,World Class,0.0,0.0,
+generalized,Time2Fit,XFIT,0.0,0.0,
+generalized,Time2Fit,Z Fitness,0.0,0.0,
+generalized,Time2Fit,Zebra,0.0,0.0,
+generalized,Time2Fit,Академия Спорта,0.0,0.0,
+generalized,Time2Fit,Арена,0.0,0.0,
+generalized,Time2Fit,Легион,0.0,0.0,
+generalized,Time2Fit,СССР,0.0,0.0,
+generalized,Time2Fit,Территория фитнеса,0.0,0.0,
+generalized,World Class,DDX,0.0,0.0,
+generalized,World Class,DorFit,0.0,0.0,
+generalized,World Class,Fitnation,0.0,0.0,
+generalized,World Class,Kometa,0.0,0.0,
+generalized,World Class,La Salute,0.0,0.0,
+generalized,World Class,Magneto,0.0,0.0,
+generalized,World Class,MetroFitness,0.0,0.0,
+generalized,World Class,Spirit,0.0,0.0,
+generalized,World Class,Time2Fit,0.0,0.0,
+generalized,World Class,XFIT,0.0,0.0,
+generalized,World Class,Z Fitness,0.0,0.0,
+generalized,World Class,Zebra,0.0,0.0,
+generalized,World Class,Академия Спорта,0.0,0.0,
+generalized,World Class,Арена,0.0,0.0,
+generalized,World Class,Легион,0.0,0.0,
+generalized,World Class,СССР,0.0,0.0,
+generalized,World Class,Территория фитнеса,0.0,0.0,
+generalized,XFIT,DDX,0.15889246749309538,0.15889246749309294,99.99999999999847
+generalized,XFIT,DorFit,0.15889246749309538,0.0,0.0
+generalized,XFIT,Fitnation,0.15889246749309538,0.0,0.0
+generalized,XFIT,Kometa,0.15889246749309538,0.0,0.0
+generalized,XFIT,La Salute,0.15889246749309538,0.0,0.0
+generalized,XFIT,Magneto,0.15889246749309538,0.0,0.0
+generalized,XFIT,MetroFitness,0.15889246749309538,0.0,0.0
+generalized,XFIT,Spirit,0.15889246749309538,0.0,0.0
+generalized,XFIT,Time2Fit,0.15889246749309538,0.0,0.0
+generalized,XFIT,World Class,0.15889246749309538,0.0,0.0
+generalized,XFIT,Z Fitness,0.15889246749309538,0.0,0.0
+generalized,XFIT,Zebra,0.15889246749309538,0.0,0.0
+generalized,XFIT,Академия Спорта,0.15889246749309538,0.0,0.0
+generalized,XFIT,Арена,0.15889246749309538,0.0,0.0
+generalized,XFIT,Легион,0.15889246749309538,0.0,0.0
+generalized,XFIT,СССР,0.15889246749309538,0.0,0.0
+generalized,XFIT,Территория фитнеса,0.15889246749309538,0.0,0.0
+generalized,Z Fitness,DDX,12.647256234137124,3.333914174781981,26.360770376290567
+generalized,Z Fitness,DorFit,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Fitnation,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Kometa,12.647256234137124,0.0,0.0
+generalized,Z Fitness,La Salute,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Magneto,12.647256234137124,0.2443885262796197,1.9323442314703245
+generalized,Z Fitness,MetroFitness,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Spirit,12.647256234137124,0.19096405774407543,1.5099247948233272
+generalized,Z Fitness,Time2Fit,12.647256234137124,0.0,0.0
+generalized,Z Fitness,World Class,12.647256234137124,0.0,0.0
+generalized,Z Fitness,XFIT,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Zebra,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Академия Спорта,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Арена,12.647256234137124,0.0,0.0
+generalized,Z Fitness,Легион,12.647256234137124,0.0,0.0
+generalized,Z Fitness,СССР,12.647256234137124,2.2222305529146835,17.570851034997617
+generalized,Z Fitness,Территория фитнеса,12.647256234137124,6.655758922416766,52.62610956241817
+generalized,Zebra,DDX,0.0,0.0,
+generalized,Zebra,DorFit,0.0,0.0,
+generalized,Zebra,Fitnation,0.0,0.0,
+generalized,Zebra,Kometa,0.0,0.0,
+generalized,Zebra,La Salute,0.0,0.0,
+generalized,Zebra,Magneto,0.0,0.0,
+generalized,Zebra,MetroFitness,0.0,0.0,
+generalized,Zebra,Spirit,0.0,0.0,
+generalized,Zebra,Time2Fit,0.0,0.0,
+generalized,Zebra,World Class,0.0,0.0,
+generalized,Zebra,XFIT,0.0,0.0,
+generalized,Zebra,Z Fitness,0.0,0.0,
+generalized,Zebra,Академия Спорта,0.0,0.0,
+generalized,Zebra,Арена,0.0,0.0,
+generalized,Zebra,Легион,0.0,0.0,
+generalized,Zebra,СССР,0.0,0.0,
+generalized,Zebra,Территория фитнеса,0.0,0.0,
+generalized,Академия Спорта,DDX,16.5865924440568,16.586592444056805,100.00000000000003
+generalized,Академия Спорта,DorFit,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Fitnation,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Kometa,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,La Salute,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Magneto,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,MetroFitness,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Spirit,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Time2Fit,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,World Class,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,XFIT,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Z Fitness,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Zebra,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Арена,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Легион,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,СССР,16.5865924440568,0.0,0.0
+generalized,Академия Спорта,Территория фитнеса,16.5865924440568,0.0,0.0
+generalized,Арена,DDX,0.0,0.0,
+generalized,Арена,DorFit,0.0,0.0,
+generalized,Арена,Fitnation,0.0,0.0,
+generalized,Арена,Kometa,0.0,0.0,
+generalized,Арена,La Salute,0.0,0.0,
+generalized,Арена,Magneto,0.0,0.0,
+generalized,Арена,MetroFitness,0.0,0.0,
+generalized,Арена,Spirit,0.0,0.0,
+generalized,Арена,Time2Fit,0.0,0.0,
+generalized,Арена,World Class,0.0,0.0,
+generalized,Арена,XFIT,0.0,0.0,
+generalized,Арена,Z Fitness,0.0,0.0,
+generalized,Арена,Zebra,0.0,0.0,
+generalized,Арена,Академия Спорта,0.0,0.0,
+generalized,Арена,Легион,0.0,0.0,
+generalized,Арена,СССР,0.0,0.0,
+generalized,Арена,Территория фитнеса,0.0,0.0,
+generalized,Легион,DDX,0.0,0.0,
+generalized,Легион,DorFit,0.0,0.0,
+generalized,Легион,Fitnation,0.0,0.0,
+generalized,Легион,Kometa,0.0,0.0,
+generalized,Легион,La Salute,0.0,0.0,
+generalized,Легион,Magneto,0.0,0.0,
+generalized,Легион,MetroFitness,0.0,0.0,
+generalized,Легион,Spirit,0.0,0.0,
+generalized,Легион,Time2Fit,0.0,0.0,
+generalized,Легион,World Class,0.0,0.0,
+generalized,Легион,XFIT,0.0,0.0,
+generalized,Легион,Z Fitness,0.0,0.0,
+generalized,Легион,Zebra,0.0,0.0,
+generalized,Легион,Академия Спорта,0.0,0.0,
+generalized,Легион,Арена,0.0,0.0,
+generalized,Легион,СССР,0.0,0.0,
+generalized,Легион,Территория фитнеса,0.0,0.0,
+generalized,СССР,DDX,4.904820887890976,2.0983312535450125,42.78099652375429
+generalized,СССР,DorFit,4.904820887890976,0.0,0.0
+generalized,СССР,Fitnation,4.904820887890976,0.0,0.0
+generalized,СССР,Kometa,4.904820887890976,0.0,0.0
+generalized,СССР,La Salute,4.904820887890976,0.0,0.0
+generalized,СССР,Magneto,4.904820887890976,0.0,0.0
+generalized,СССР,MetroFitness,4.904820887890976,0.0,0.0
+generalized,СССР,Spirit,4.904820887890976,2.348403233924163,47.879490150637345
+generalized,СССР,Time2Fit,4.904820887890976,0.0,0.0
+generalized,СССР,World Class,4.904820887890976,0.0,0.0
+generalized,СССР,XFIT,4.904820887890976,0.0,0.0
+generalized,СССР,Z Fitness,4.904820887890976,0.4580864004218004,9.339513325608369
+generalized,СССР,Zebra,4.904820887890976,0.0,0.0
+generalized,СССР,Академия Спорта,4.904820887890976,0.0,0.0
+generalized,СССР,Арена,4.904820887890976,0.0,0.0
+generalized,СССР,Легион,4.904820887890976,0.0,0.0
+generalized,СССР,Территория фитнеса,4.904820887890976,0.0,0.0
+generalized,Территория фитнеса,DDX,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,DorFit,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Fitnation,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Kometa,28.904346053630668,3.011093981928899,10.417443717086538
+generalized,Территория фитнеса,La Salute,28.904346053630668,10.269436752104674,35.52904028013716
+generalized,Территория фитнеса,Magneto,28.904346053630668,0.1273093718293834,0.44045062148497255
+generalized,Территория фитнеса,MetroFitness,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Spirit,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Time2Fit,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,World Class,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,XFIT,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Z Fitness,28.904346053630668,15.496505947767716,53.61306538129135
+generalized,Территория фитнеса,Zebra,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Академия Спорта,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Арена,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,Легион,28.904346053630668,0.0,0.0
+generalized,Территория фитнеса,СССР,28.904346053630668,0.0,0.0
+logit,DDX,DorFit,21.13224404299419,0.0476447114354088,0.22545978239922929
+logit,DDX,Fitnation,21.13224404299419,0.12854610657159726,0.6082936876465477
+logit,DDX,Kometa,21.13224404299419,0.6883942811228874,3.257554094692113
+logit,DDX,La Salute,21.13224404299419,0.7217568634537441,3.4154293409886236
+logit,DDX,Magneto,21.13224404299419,0.935436942445774,4.426585934473401
+logit,DDX,MetroFitness,21.13224404299419,0.9290579946513811,4.396400083025656
+logit,DDX,Spirit,21.13224404299419,3.035373221090868,14.363705127175841
+logit,DDX,Time2Fit,21.13224404299419,0.12231608458886994,0.5788125687930451
+logit,DDX,World Class,21.13224404299419,0.08099531796438728,0.3832783579424875
+logit,DDX,XFIT,21.13224404299419,1.3415043784874898,6.348139723155565
+logit,DDX,Z Fitness,21.13224404299419,2.4170729072884747,11.4378430533495
+logit,DDX,Zebra,21.13224404299419,0.46672009265193015,2.2085685349003823
+logit,DDX,Академия Спорта,21.13224404299419,3.8148597351430666,18.052317242700866
+logit,DDX,Арена,21.13224404299419,0.08439237289153828,0.3993535789187341
+logit,DDX,Легион,21.13224404299419,0.9198618255011923,4.352882844007033
+logit,DDX,СССР,21.13224404299419,2.9979839308571012,14.186775075839613
+logit,DDX,Территория фитнеса,21.13224404299419,2.4003272768484845,11.358600969991384
+logit,DorFit,DDX,0.11653200331903507,0.033637482708176236,28.865446186559875
+logit,DorFit,Fitnation,0.11653200331903507,0.0006646086524493833,0.5703228585454361
+logit,DorFit,Kometa,0.11653200331903507,0.0013534279151756756,1.1614216495277552
+logit,DorFit,La Salute,0.11653200331903507,0.0014680216501297139,1.2597583567757287
+logit,DorFit,Magneto,0.11653200331903507,0.0019600476983807624,1.6819823246448866
+logit,DorFit,MetroFitness,0.11653200331903507,0.003055571604789531,2.6220879395887073
+logit,DorFit,Spirit,0.11653200331903507,0.009846202498318135,8.449354870663065
+logit,DorFit,Time2Fit,0.11653200331903507,0.00040814390428639546,0.3502419015049462
+logit,DorFit,World Class,0.11653200331903507,0.0005378925446413441,0.4615835387028666
+logit,DorFit,XFIT,0.11653200331903507,0.006039641041835964,5.182817483452128
+logit,DorFit,Z Fitness,0.11653200331903507,0.005972350784585245,5.125073468645745
+logit,DorFit,Zebra,0.11653200331903507,0.0026904117239641145,2.308732062726537
+logit,DorFit,Академия Спорта,0.11653200331903507,0.031099186114641242,26.687249192395292
+logit,DorFit,Арена,0.11653200331903507,0.0005630224221822577,0.48314832504925287
+logit,DorFit,Легион,0.11653200331903507,0.003075678252447478,2.639342124778419
+logit,DorFit,СССР,0.11653200331903507,0.009936446381978215,8.526796158111814
+logit,DorFit,Территория фитнеса,0.11653200331903507,0.004223867421057292,3.624641558330903
+logit,Fitnation,DDX,0.3942798831092943,0.09419499510557117,23.8903883106459
+logit,Fitnation,DorFit,0.3942798831092943,0.0006642182677320807,0.16846364630476457
+logit,Fitnation,Kometa,0.3942798831092943,0.013859980404307137,3.5152644093853387
+logit,Fitnation,La Salute,0.3942798831092943,0.009687179163567095,2.4569296021835867
+logit,Fitnation,Magneto,0.3942798831092943,0.017360334660097898,4.403048545919757
+logit,Fitnation,MetroFitness,0.3942798831092943,0.016418923216969805,4.1642812429307945
+logit,Fitnation,Spirit,0.3942798831092943,0.048620972121568684,12.331588347379864
+logit,Fitnation,Time2Fit,0.3942798831092943,0.002143165736450514,0.5435645662541776
+logit,Fitnation,World Class,0.3942798831092943,0.00142686792063082,0.3618921435652583
+logit,Fitnation,XFIT,0.3942798831092943,0.015629610160990737,3.964090188354401
+logit,Fitnation,Z Fitness,0.3942798831092943,0.03273773766623833,8.303172205507487
+logit,Fitnation,Zebra,0.3942798831092943,0.005171135202249433,1.311539194307815
+logit,Fitnation,Академия Спорта,0.3942798831092943,0.04235880333836839,10.743333645208203
+logit,Fitnation,Арена,0.3942798831092943,0.0014862936137919336,0.37696410024042065
+logit,Fitnation,Легион,0.3942798831092943,0.016097423687365442,4.082740301235009
+logit,Fitnation,СССР,0.3942798831092943,0.039328971395088175,9.974886642691377
+logit,Fitnation,Территория фитнеса,0.3942798831092943,0.03709327144831498,9.407852907887957
+logit,Kometa,DDX,3.5760591518252145,0.5876681962559793,16.433402561477052
+logit,Kometa,DorFit,3.5760591518252145,0.0013995451320696906,0.03913652075233054
+logit,Kometa,Fitnation,3.5760591518252145,0.014832959839334914,0.41478508071557474
+logit,Kometa,La Salute,3.5760591518252145,0.19603057384128864,5.481748637777285
+logit,Kometa,Magneto,3.5760591518252145,0.29027101545305367,8.11706415160666
+logit,Kometa,MetroFitness,3.5760591518252145,0.11904303354075862,3.328888826685075
+logit,Kometa,Spirit,3.5760591518252145,0.37684093871414603,10.537883259615743
+logit,Kometa,Time2Fit,3.5760591518252145,0.01516255155150803,0.42400169873501925
+logit,Kometa,World Class,3.5760591518252145,0.008616964480790218,0.24096258241120352
+logit,Kometa,XFIT,3.5760591518252145,0.11922642370236236,3.3340171020803555
+logit,Kometa,Z Fitness,3.5760591518252145,0.4312578704393548,12.059584367312311
+logit,Kometa,Zebra,3.5760591518252145,0.04234815036639783,1.184212804331925
+logit,Kometa,Академия Спорта,3.5760591518252145,0.1338901806845456,3.744070637539882
+logit,Kometa,Арена,3.5760591518252145,0.00896119678496149,0.2505886061864416
+logit,Kometa,Легион,3.5760591518252145,0.11347882525977848,3.1732927348771365
+logit,Kometa,СССР,3.5760591518252145,0.303353807660244,8.482907993997044
+logit,Kometa,Территория фитнеса,3.5760591518252145,0.8136769181186523,22.75345243389928
+logit,La Salute,DDX,4.376951773810329,0.6420229701120022,14.668266942157624
+logit,La Salute,DorFit,4.376951773810329,0.0015331890979231738,0.03502869524624589
+logit,La Salute,Fitnation,4.376951773810329,0.010324880540217574,0.2358920334008915
+logit,La Salute,Kometa,4.376951773810329,0.20099431111664767,4.592107053116404
+logit,La Salute,Magneto,4.376951773810329,0.2427640895996639,5.54641910957879
+logit,La Salute,MetroFitness,4.376951773810329,0.08222652657797447,1.8786253727989484
+logit,La Salute,Spirit,4.376951773810329,0.31091634695425974,7.103490351770392
+logit,La Salute,Time2Fit,4.376951773810329,0.01046907926340579,0.23918653447469895
+logit,La Salute,World Class,4.376951773810329,0.006067699676980537,0.13862843345194864
+logit,La Salute,XFIT,4.376951773810329,0.175575396402329,4.011362369877859
+logit,La Salute,Z Fitness,4.376951773810329,0.6171202415435779,14.099315538182127
+logit,La Salute,Zebra,4.376951773810329,0.08039299162676805,1.8367346907453455
+logit,La Salute,Академия Спорта,4.376951773810329,0.1301756022116045,2.9741155246561224
+logit,La Salute,Арена,4.376951773810329,0.006311881951642895,0.14420725376528706
+logit,La Salute,Легион,4.376951773810329,0.07834941126674755,1.7900451116586313
+logit,La Salute,СССР,4.376951773810329,0.371500579103456,8.487655297605631
+logit,La Salute,Территория фитнеса,4.376951773810329,1.410206576765125,32.218919687512994
+logit,Magneto,DDX,4.488324515023472,0.7889572300861083,17.577989903476986
+logit,Magneto,DorFit,4.488324515023472,0.002026121284241872,0.04514204080966004
+logit,Magneto,Fitnation,4.488324515023472,0.018589673180483324,0.4141784560866608
+logit,Magneto,Kometa,4.488324515023472,0.29197837362501655,6.505286608570673
+logit,Magneto,La Salute,4.488324515023472,0.23769489732178517,5.295849186621082
+logit,Magneto,MetroFitness,4.488324515023472,0.14831276056021503,3.3044125945835137
+logit,Magneto,Spirit,4.488324515023472,0.4897824483652542,10.912367114406228
+logit,Magneto,Time2Fit,4.488324515023472,0.01893689666653181,0.42191460539775116
+logit,Magneto,World Class,4.488324515023472,0.010843438511519116,0.2415921236359713
+logit,Magneto,XFIT,4.488324515023472,0.16180574904082334,3.6050367681575084
+logit,Magneto,Z Fitness,4.488324515023472,0.5535136438225603,12.332299992342813
+logit,Magneto,Zebra,4.488324515023472,0.05586582299226084,1.2446921519436676
+logit,Magneto,Академия Спорта,4.488324515023472,0.19184997330425446,4.274422953645346
+logit,Magneto,Арена,4.488324515023472,0.011277732386572759,0.251268203732229
+logit,Magneto,Легион,4.488324515023472,0.14177809592566648,3.158820077539002
+logit,Magneto,СССР,4.488324515023472,0.41094184924707555,9.155796285931578
+logit,Magneto,Территория фитнеса,4.488324515023472,0.9541698087031119,21.258930933119526
+logit,MetroFitness,DDX,2.930207660865215,0.7114238072646657,24.27895526880851
+logit,MetroFitness,DorFit,2.930207660865215,0.003145451858659512,0.1073456977356595
+logit,MetroFitness,Fitnation,2.930207660865215,0.017264831427529548,0.5892016343453176
+logit,MetroFitness,Kometa,2.930207660865215,0.11554775782667281,3.943330002507554
+logit,MetroFitness,La Salute,2.930207660865215,0.07897244166520778,2.695114162724196
+logit,MetroFitness,Magneto,2.930207660865215,0.1437690084127663,4.906444356585807
+logit,MetroFitness,Spirit,2.930207660865215,0.3880429234723888,13.242847210283031
+logit,MetroFitness,Time2Fit,2.930207660865215,0.017240056936161874,0.5883561484878287
+logit,MetroFitness,World Class,2.930207660865215,0.01028435227143873,0.3509769088652927
+logit,MetroFitness,XFIT,2.930207660865215,0.11714676553816616,3.9978997769590072
+logit,MetroFitness,Z Fitness,2.930207660865215,0.26417558992578627,9.01559276682056
+logit,MetroFitness,Zebra,2.930207660865215,0.03646038529310114,1.2442935625366336
+logit,MetroFitness,Академия Спорта,2.930207660865215,0.2723324208154718,9.293963170346059
+logit,MetroFitness,Арена,2.930207660865215,0.010701719981946856,0.3652205311205457
+logit,MetroFitness,Легион,2.930207660865215,0.12944837497790251,4.4177201741285375
+logit,MetroFitness,СССР,2.930207660865215,0.3082218541139081,10.518771697665214
+logit,MetroFitness,Территория фитнеса,2.930207660865215,0.3060299190834499,10.44396693008055
+logit,Spirit,DDX,9.7769361465182,2.5549413057433092,26.132330900546844
+logit,Spirit,DorFit,9.7769361465182,0.010839214417511678,0.11086514481708855
+logit,Spirit,Fitnation,9.7769361465182,0.05654212632520017,0.5783215260676134
+logit,Spirit,Kometa,9.7769361465182,0.3995122058679481,4.08627201692653
+logit,Spirit,La Salute,9.7769361465182,0.31712729800950523,3.2436265641608166
+logit,Spirit,Magneto,9.7769361465182,0.5199258364821375,5.3178810691864395
+logit,Spirit,MetroFitness,9.7769361465182,0.43235678192789884,4.422211370193631
+logit,Spirit,Time2Fit,9.7769361465182,0.05625185535312932,0.5753525901175283
+logit,Spirit,World Class,9.7769361465182,0.03381919064595976,0.3459078604906669
+logit,Spirit,XFIT,9.7769361465182,0.45210394137755294,4.6241883408286135
+logit,Spirit,Z Fitness,9.7769361465182,1.0363750288558187,10.600202490070435
+logit,Spirit,Zebra,9.7769361465182,0.1418776399661108,1.451146226587936
+logit,Spirit,Академия Спорта,9.7769361465182,0.9352908363735608,9.566297890844263
+logit,Spirit,Арена,9.7769361465182,0.03519477116270575,0.3599775086517206
+logit,Spirit,Легион,9.7769361465182,0.4223115832187947,4.319467539625795
+logit,Spirit,СССР,9.7769361465182,1.1774247537521454,12.04288067455012
+logit,Spirit,Территория фитнеса,9.7769361465182,1.1950417770389148,12.223070286334005
+logit,Time2Fit,DDX,0.38112837465507604,0.0897605558932284,23.55126562656542
+logit,Time2Fit,DorFit,0.38112837465507604,0.0004078736737717359,0.10701739909574157
+logit,Time2Fit,Fitnation,0.38112837465507604,0.002143020531784945,0.562283124085
+logit,Time2Fit,Kometa,0.38112837465507604,0.014158203367678368,3.714812202185588
+logit,Time2Fit,La Salute,0.38112837465507604,0.009810211383190826,2.5739913466346183
+logit,Time2Fit,Magneto,0.38112837465507604,0.01766889508034275,4.635943229452079
+logit,Time2Fit,MetroFitness,0.38112837465507604,0.0163781417136053,4.297276928916047
+logit,Time2Fit,Spirit,0.38112837465507604,0.04822877661405478,12.654207826353042
+logit,Time2Fit,World Class,0.38112837465507604,0.0012796424800831097,0.33575103959163244
+logit,Time2Fit,XFIT,0.38112837465507604,0.014782380771031889,3.8785831111131652
+logit,Time2Fit,Z Fitness,0.38112837465507604,0.0328489578198603,8.618869652407499
+logit,Time2Fit,Zebra,0.38112837465507604,0.004628483481378565,1.2144158738029873
+logit,Time2Fit,Академия Спорта,0.38112837465507604,0.035111118658743834,9.21241266555387
+logit,Time2Fit,Арена,0.38112837465507604,0.0013316507124437327,0.34939689642601035
+logit,Time2Fit,Легион,0.38112837465507604,0.01603629766572867,4.207584302859014
+logit,Time2Fit,СССР,0.38112837465507604,0.03868942496082006,10.151284326661397
+logit,Time2Fit,Территория фитнеса,0.38112837465507604,0.03786473984733085,9.934904448297432
+logit,World Class,DDX,0.24416034633870012,0.05911344994389722,24.210913373253014
+logit,World Class,DorFit,0.24416034633870012,0.0005366546632250696,0.21979599524347837
+logit,World Class,Fitnation,0.24416034633870012,0.0014231521058772345,0.582876018656622
+logit,World Class,Kometa,0.24416034633870012,0.008041004989366662,3.2933296130781824
+logit,World Class,La Salute,0.24416034633870012,0.005693542194840084,2.3318865164706075
+logit,World Class,Magneto,0.24416034633870012,0.010115436995627114,4.142948331829012
+logit,World Class,MetroFitness,0.24416034633870012,0.009765548999076223,3.999645784221414
+logit,World Class,Spirit,0.24416034633870012,0.029111476890800958,11.923097803284326
+logit,World Class,Time2Fit,0.24416034633870012,0.001276248506674349,0.5227091646175552
+logit,World Class,XFIT,0.24416034633870012,0.009950225576293548,4.075283200364796
+logit,World Class,Z Fitness,0.24416034633870012,0.019429973209506457,7.957874200650554
+logit,World Class,Zebra,0.24416034633870012,0.003479255736680953,1.4249880412008085
+logit,World Class,Академия Спорта,0.24416034633870012,0.030236989796090796,12.384070652548115
+logit,World Class,Арена,0.24416034633870012,0.0009624363961305282,0.39418210637505935
+logit,World Class,Легион,0.24416034633870012,0.00958764523675848,3.926782288987444
+logit,World Class,СССР,0.24416034633870012,0.023864363942259104,9.77405393632362
+logit,World Class,Территория фитнеса,0.24416034633870012,0.02157294115560049,8.835562972897502
+logit,XFIT,DDX,4.185666723745132,1.0305390398977607,24.620666381571926
+logit,XFIT,DorFit,4.185666723745132,0.006371403949723992,0.15221957146227755
+logit,XFIT,Fitnation,4.185666723745132,0.016296656246540364,0.3893443344184581
+logit,XFIT,Kometa,4.185666723745132,0.11692434001193419,2.793446008221982
+logit,XFIT,La Salute,4.185666723745132,0.16672150409653863,3.9831528666803244
+logit,XFIT,Magneto,4.185666723745132,0.15833977087363493,3.7829044050587997
+logit,XFIT,MetroFitness,4.185666723745132,0.11791150135854789,2.817030335684404
+logit,XFIT,Spirit,4.185666723745132,0.4181822360565608,9.990815410224338
+logit,XFIT,Time2Fit,4.185666723745132,0.01540360274546948,0.3680083428067843
+logit,XFIT,World Class,4.185666723745132,0.010408167022856435,0.24866210593909183
+logit,XFIT,Z Fitness,4.185666723745132,0.45645277539144047,10.90513902604813
+logit,XFIT,Zebra,4.185666723745132,0.08183626035800762,1.9551547163025083
+logit,XFIT,Академия Спорта,4.185666723745132,0.48033992478669596,11.475828260805988
+logit,XFIT,Арена,4.185666723745132,0.01084812573888777,0.25917318446179094
+logit,XFIT,Легион,4.185666723745132,0.11571313279274209,2.7645089881692155
+logit,XFIT,СССР,4.185666723745132,0.4638977935702293,11.083008375668191
+logit,XFIT,Территория фитнеса,4.185666723745132,0.5194804888475613,12.410937686475796
+logit,Z Fitness,DDX,10.119128535048253,2.1240362764733582,20.990308296970653
+logit,Z Fitness,DorFit,10.119128535048253,0.006430291987237144,0.06354590679390439
+logit,Z Fitness,Fitnation,10.119128535048253,0.03658437187279545,0.3615367839837504
+logit,Z Fitness,Kometa,10.119128535048253,0.4620316109389009,4.565922938310593
+logit,Z Fitness,La Salute,10.119128535048253,0.649581126668699,6.419338626037144
+logit,Z Fitness,Magneto,10.119128535048253,0.5925090888204227,5.855337114932668
+logit,Z Fitness,MetroFitness,10.119128535048253,0.28640276316683266,2.8303105566339855
+logit,Z Fitness,Spirit,10.119128535048253,1.0414025092391928,10.291424855729701
+logit,Z Fitness,Time2Fit,10.119128535048253,0.03679139471362286,0.36358264040419586
+logit,Z Fitness,World Class,10.119128535048253,0.0216964686337954,0.21441044610361737
+logit,Z Fitness,XFIT,10.119128535048253,0.503696490096714,4.977666686929895
+logit,Z Fitness,Zebra,10.119128535048253,0.18006798429518978,1.7794811447597756
+logit,Z Fitness,Академия Спорта,10.119128535048253,0.5592117073741072,5.526283270710926
+logit,Z Fitness,Арена,10.119128535048253,0.022574614141478322,0.2230885205508527
+logit,Z Fitness,Легион,10.119128535048253,0.2757037691060673,2.724580166672946
+logit,Z Fitness,СССР,10.119128535048253,1.1567139977316376,11.430964570963638
+logit,Z Fitness,Территория фитнеса,10.119128535048253,2.163694069788198,21.38221747351172
+logit,Zebra,DDX,1.5260890327033438,0.3485534911753909,22.83965638347826
+logit,Zebra,DorFit,1.5260890327033438,0.0027552982423682953,0.18054636284801198
+logit,Zebra,Fitnation,1.5260890327033438,0.00524690743709999,0.3438139796998289
+logit,Zebra,Kometa,1.5260890327033438,0.04057917444199566,2.6590306051877537
+logit,Zebra,La Salute,1.5260890327033438,0.07303737944862032,4.785918637999808
+logit,Zebra,Magneto,1.5260890327033438,0.05338963140745445,3.4984611161826527
+logit,Zebra,MetroFitness,1.5260890327033438,0.035856021760597656,2.3495366909938147
+logit,Zebra,Spirit,1.5260890327033438,0.12936480286811403,8.476884381965231
+logit,Zebra,Time2Fit,1.5260890327033438,0.004690392047510095,0.30734720891096656
+logit,Zebra,World Class,1.5260890327033438,0.003542575586029273,0.23213426675073376
+logit,Zebra,XFIT,1.5260890327033438,0.07890672220950012,5.170518922459145
+logit,Zebra,Z Fitness,1.5260890327033438,0.15823193126584556,10.368460022646937
+logit,Zebra,Академия Спорта,1.5260890327033438,0.1837129016544523,12.038150967445176
+logit,Zebra,Арена,1.5260890327033438,0.003696424513446206,0.2422155217836988
+logit,Zebra,Легион,1.5260890327033438,0.03524145757120323,2.3092661578712628
+logit,Zebra,СССР,1.5260890327033438,0.15082648928097697,9.883203800619679
+logit,Zebra,Территория фитнеса,1.5260890327033438,0.21845743179273747,14.314854973156955
+logit,Академия Спорта,DDX,9.066460067120962,3.548245455803201,39.13595195406778
+logit,Академия Спорта,DorFit,9.066460067120962,0.045402629273034206,0.5007757044856398
+logit,Академия Спорта,Fitnation,9.066460067120962,0.05612881786629792,0.6190819509573103
+logit,Академия Спорта,Kometa,9.066460067120962,0.1520409895724204,1.6769608915368084
+logit,Академия Спорта,La Salute,9.066460067120962,0.14882078304243418,1.6414430984163806
+logit,Академия Спорта,Magneto,9.066460067120962,0.22093595532409083,2.4368491526842253
+logit,Академия Спорта,MetroFitness,9.066460067120962,0.3374523289806932,3.72198549910837
+logit,Академия Спорта,Spirit,9.066460067120962,1.070536456708922,11.807656447869503
+logit,Академия Спорта,Time2Fit,9.066460067120962,0.045069569265612675,0.4971021648135316
+logit,Академия Спорта,World Class,9.066460067120962,0.04115725340702528,0.45395063897407856
+logit,Академия Спорта,XFIT,9.066460067120962,0.6080881706266563,6.707007653757346
+logit,Академия Спорта,Z Fitness,9.066460067120962,0.6390830753309853,7.048871010291947
+logit,Академия Спорта,Zebra,9.066460067120962,0.24432805927114098,2.694856178291501
+logit,Академия Спорта,Арена,9.066460067120962,0.043016649807057605,0.47445915482554446
+logit,Академия Спорта,Легион,9.066460067120962,0.3396280626785497,3.7459831087790585
+logit,Академия Спорта,СССР,9.066460067120962,1.0741410612163307,11.847414021175105
+logit,Академия Спорта,Территория фитнеса,9.066460067120962,0.4523847489465229,4.989651369966016
+logit,Арена,DDX,0.2542971529021834,0.06160056176493711,24.22385035062978
+logit,Арена,DorFit,0.2542971529021834,0.0005619004179733544,0.220962134872777
+logit,Арена,Fitnation,0.2542971529021834,0.0014827429452026197,0.5830749295777463
+logit,Арена,Kometa,0.2542971529021834,0.008363515290682244,3.288874922598646
+logit,Арена,La Salute,0.2542971529021834,0.005923449790199875,2.329341765174366
+logit,Арена,Magneto,0.2542971529021834,0.010522258000178475,4.137780498166219
+logit,Арена,MetroFitness,0.2542971529021834,0.01016404541872129,3.9969167183837633
+logit,Арена,Spirit,0.2542971529021834,0.03030327454605697,11.91648203694725
+logit,Арена,Time2Fit,0.2542971529021834,0.0013283671238005779,0.5223680676879385
+logit,Арена,World Class,0.2542971529021834,0.0009626581527938938,0.3785564021490185
+logit,Арена,XFIT,0.2542971529021834,0.010372142002277762,4.078748772412507
+logit,Арена,Z Fitness,0.2542971529021834,0.02022021499450588,7.9514122607120505
+logit,Арена,Zebra,0.2542971529021834,0.003630839375705852,1.4277939545404472
+logit,Арена,Академия Спорта,0.2542971529021834,0.03159465609297385,12.424305869097513
+logit,Арена,Легион,0.2542971529021834,0.009979222186515369,3.924236694208654
+logit,Арена,СССР,0.2542971529021834,0.02484892254934401,9.771608634132944
+logit,Арена,Территория фитнеса,0.2542971529021834,0.022438382250324906,8.823685988712558
+logit,Легион,DDX,2.861226324064137,0.7018834270817287,24.53086011332235
+logit,Легион,DorFit,2.861226324064137,0.0031656958966836124,0.11064122645799655
+logit,Легион,Fitnation,2.861226324064137,0.016905983536966207,0.5908649516740306
+logit,Легион,Kometa,2.861226324064137,0.11003349605854185,3.8456760701910606
+logit,Легион,La Salute,2.861226324064137,0.07523322652818631,2.6294049476422994
+logit,Легион,Magneto,2.861226324064137,0.13732032009972883,4.799351905328362
+logit,Легион,MetroFitness,2.861226324064137,0.12928195177636903,4.518410539182186
+logit,Легион,Spirit,2.861226324064137,0.37862901660035675,13.233102653080072
+logit,Легион,Time2Fit,2.861226324064137,0.016859271794533615,0.589232373990828
+logit,Легион,World Class,2.861226324064137,0.010084714698317926,0.3524612720602059
+logit,Легион,XFIT,2.861226324064137,0.1148643347296856,4.014514118076834
+logit,Легион,Z Fitness,2.861226324064137,0.2543657696694446,8.890096093766497
+logit,Легион,Zebra,2.861226324064137,0.03581432909097049,1.2517125538010279
+logit,Легион,Академия Спорта,2.861226324064137,0.2734585474718916,9.55738961199917
+logit,Легион,Арена,2.861226324064137,0.010494334004190642,0.3667774868394298
+logit,Легион,СССР,2.861226324064137,0.3019712348323864,10.5539094301167
+logit,Легион,Территория фитнеса,2.861226324064137,0.2908606701941583,10.165594652471063
+logit,СССР,DDX,9.549657981343016,2.482680641996847,25.997587000992212
+logit,СССР,DorFit,9.549657981343016,0.010915104557794458,0.11429838198518825
+logit,СССР,Fitnation,9.549657981343016,0.04409697526636036,0.46176496951526197
+logit,СССР,Kometa,9.549657981343016,0.3150416313049105,3.2989833973153937
+logit,СССР,La Salute,9.549657981343016,0.3745592213407676,3.9222265558885647
+logit,СССР,Magneto,9.549657981343016,0.4277083204675183,4.478781557445553
+logit,СССР,MetroFitness,9.549657981343016,0.3328516499168179,3.4854824179787784
+logit,СССР,Spirit,9.549657981343016,1.1614788344470686,12.162517618078338
+logit,СССР,Time2Fit,9.549657981343016,0.043467113498127596,0.45516932211654554
+logit,СССР,World Class,9.549657981343016,0.026755399345062797,0.28017128359292354
+logit,СССР,XFIT,9.549657981343016,0.49903940539584735,5.225730663556864
+logit,СССР,Z Fitness,9.549657981343016,1.1281867434221056,11.813896849774332
+logit,СССР,Zebra,9.549657981343016,0.16608435669770993,1.7391654970490649
+logit,СССР,Академия Спорта,9.549657981343016,0.927478374008448,9.712163260929813
+logit,СССР,Арена,9.549657981343016,0.027853528997146715,0.29167043522986497
+logit,СССР,Легион,9.549657981343016,0.3265077052327574,3.4190512987025214
+logit,СССР,Территория фитнеса,9.549657981343016,1.2549529754477273,13.1413394898488
+logit,Территория фитнеса,DDX,15.020650284614243,2.642952307647839,17.595458635735856
+logit,Территория фитнеса,DorFit,15.020650284614243,0.005018212630307328,0.033408757511966834
+logit,Территория фитнеса,Fitnation,15.020650284614243,0.04874435467749427,0.3245156085380901
+logit,Территория фитнеса,Kometa,15.020650284614243,1.0948659911721963,7.28907184726666
+logit,Территория фитнеса,La Salute,15.020650284614243,1.95608709837275,13.022652557035988
+logit,Территория фитнеса,Magneto,15.020650284614243,1.2681399106285767,8.44264320518494
+logit,Территория фитнеса,MetroFitness,15.020650284614243,0.39325013068704573,2.6180632877782566
+logit,Территория фитнеса,Spirit,15.020650284614243,1.4522732623855994,9.66851124863198
+logit,Территория фитнеса,Time2Fit,15.020650284614243,0.04990519761414053,0.33224392199090585
+logit,Территория фитнеса,World Class,15.020650284614243,0.028290265671889442,0.18834248275434093
+logit,Территория фитнеса,XFIT,15.020650284614243,0.6828166961381195,4.54585309690309
+logit,Территория фитнеса,Z Fitness,15.020650284614243,2.6591291178508776,17.703155771988396
+logit,Территория фитнеса,Zebra,15.020650284614243,0.31029475887389446,2.065787785444493
+logit,Территория фитнеса,Академия Спорта,15.020650284614243,0.4700827199206401,3.1295763566384944
+logit,Территория фитнеса,Арена,15.020650284614243,0.02941972682716293,0.19586187195435714
+logit,Территория фитнеса,Легион,15.020650284614243,0.3732974227261949,2.4852281069919195
+logit,Территория фитнеса,СССР,15.020650284614243,1.5560831107895172,10.359625457650285
